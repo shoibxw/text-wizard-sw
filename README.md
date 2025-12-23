@@ -1,2 +1,3 @@
 # text-wizard-sw
  A Text utility app for everyone...
+Created at 23 - 12 - 2025
